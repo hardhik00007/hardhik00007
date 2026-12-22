@@ -1,76 +1,93 @@
-<p align="center">
-  <img src="assets/profile-banner.svg" alt="Isometric retro coding desk in a Japanese editorial illustration style" width="100%">
-</p>
-
-<h1 align="center">Hardhik</h1>
+## Learning log
 
 <p align="center">
-  <strong>Software Engineer | Distributed Systems &amp; Cloud</strong><br>
-  <a href="https://github.com/hardhik00007">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/hardhik-yarlagadda-b38674325">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:yarlagaddahardhik@gmail.com">Email</a>
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=hardhik00007"><img src="https://www.gitskins.com/api/section/hero?username=hardhik00007&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F225023410%3Fu%3Df3785e8eb252533d29c6d4e1855eb499b5a4d941%26v%3D4" alt="hardhik00007 hero visual" /></a>
 </p>
 
----
+**hardhik00007** · Backend or systems engineer
 
-## About
+## Currently learning
 
-I'm a Computer Science student interested in backend engineering, distributed systems, cloud infrastructure, and full-stack development. I like understanding how software behaves beyond the happy path: data flow, concurrency, failure handling, and the design decisions that make systems dependable.
+> Building useful things and learning in public.
 
-## Selected work
+**Learning next**
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/hardhik00007/AQShield-"><img src="assets/project-aqshield.svg" width="100%" alt="Network nodes connected inside a shield" /></a>
-      <h3><a href="https://github.com/hardhik00007/AQShield-">AQShield</a></h3>
-      <p>A research prototype for adaptive quantum-secure communication, combining quantum and network simulation, attack modelling, benchmarking, and a React + TypeScript dashboard.</p>
-      <sub>TypeScript · Quantum computing · Simulation</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/hardhik00007/Variable"><img src="assets/project-variable.svg" width="100%" alt="A desktop file viewer window with text and tabs" /></a>
-      <h3><a href="https://github.com/hardhik00007/Variable">Variable</a></h3>
-      <p>A minimal JavaFX desktop file viewer and workspace for text, images, and PDFs, with tab reuse and drag-and-drop.</p>
-      <sub>Java · JavaFX · Maven</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/hardhik00007/quantum-job-tracker"><img src="assets/project-quantum.svg" width="100%" alt="Quantum circuit board with connected nodes" /></a>
-      <h3><a href="https://github.com/hardhik00007/quantum-job-tracker">Quantum Job Tracker</a></h3>
-      <p>A Streamlit dashboard to submit quantum circuits to IBM Quantum backends, track jobs, and inspect measurement results.</p>
-      <sub>Python · Streamlit · Qiskit</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/karthikvemula1307/idea-incubator-"><img src="assets/project-idea-incubator.svg" width="100%" alt="A small sprout growing from a notebook-like container" /></a>
-      <h3><a href="https://github.com/karthikvemula1307/idea-incubator-">Idea Incubator</a></h3>
-      <p>A collaborative MERN platform for students and mentors to organise ideas, projects, tasks, and progress updates.</p>
-      <sub>JavaScript · MERN · Collaboration</sub>
-      <br><sub>Repository hosted under <code>karthikvemula1307</code>.</sub>
-    </td>
-  </tr>
-</table>
+- Jupyter Notebook
+- Python
+- Java
 
-## Technologies
+👥 **0** followers · **5** following
 
-**Languages:** C++ · Java · Python · JavaScript · TypeScript · SQL  
-**Database:** MongoDB  
-**Interests:** Backend systems · Distributed computing · Cloud infrastructure · Full-stack development
+## Tools I’m practicing
 
-## GitHub activity
+- **Jupyter Notebook** · 89%
+- **Python** · 3%
+- **Java** · 3%
+- **TypeScript** · 2%
+- **C** · 1%
+- **CSS** · 1%
+- **JavaScript** · 1%
+
+## Projects in progress
+
+<details>
+<summary><b>AQShield-</b> · TypeScript</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/hardhik00007/AQShield-)
+</details>
+
+<details>
+<summary><b>legal-case-management-system-</b> · JavaScript</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 0 · 🍴 2
+
+[View repository](https://github.com/hardhik00007/legal-case-management-system-)
+</details>
+
+<details>
+<summary><b>quantum-job-tracker</b> · Python</summary>
+
+The Quantum Job Tracker is a Streamlit app that connects to IBM Quantum backends, letting users submit circuits, track jobs, and view results in a clean dashboard. It simplifies IBM’s raw API, making quantum experiments easier to understand for beginners, students, and researchers.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/hardhik00007/quantum-job-tracker)
+</details>
+
+<details>
+<summary><b>idea-incubator-</b> · JavaScript</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/karthikvemula1307/idea-incubator-)
+</details>
+
+## Progress so far
+
+- **Current streak:** 0 days
+- **Longest streak:** 3 days
+- **Active days:** 14 days
 
 <p align="center">
-  <img src="assets/profile-stats.svg" width="100%" alt="Public GitHub profile statistics" />
+  <img src="https://www.gitskins.com/api/section/stats?username=hardhik00007&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F225023410%3Fu%3Df3785e8eb252533d29c6d4e1855eb499b5a4d941%26v%3D4" alt="hardhik00007 stats visual" />
 </p>
+
+## Learning streak
 
 <p align="center">
-  <img src="assets/languages.svg" width="100%" alt="Primary languages across public repositories" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=hardhik00007&theme=neon" alt="hardhik00007 contribution activity" />
 </p>
+
+## Say hello
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=hardhik00007&amp;theme=dark&amp;hide_border=true&amp;background=292B2D&amp;ring=B8C45A&amp;fire=C98C75&amp;currStreakLabel=E8E6DE&amp;sideLabels=B8BAB5&amp;dates=969A9A&amp;currStreakNum=E8E6DE&amp;sideNums=E8E6DE" alt="GitHub contribution streak" />
+  <img src="https://www.gitskins.com/api/section/social?username=hardhik00007&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F225023410%3Fu%3Df3785e8eb252533d29c6d4e1855eb499b5a4d941%26v%3D4" alt="hardhik00007 social visual" />
 </p>
 
-<p align="center"><sub>For the full contribution calendar, see the Activity section on my <a href="https://github.com/hardhik00007">GitHub profile</a>.</sub></p>
+<a href="https://github.com/hardhik00007">GitHub</a>
+
+<p align="center"><sub>hardhik00007 · Learning profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=hardhik00007">GitSkins</a></sub></p>

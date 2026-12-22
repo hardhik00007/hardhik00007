@@ -8,9 +8,9 @@
 
 <p align="center">
 <a href="https://github.com/hardhik00007/AQShield-"><img src="assets/card-hardhik00007-aqshield-.svg" alt="AQShield-" width="49%"></a>
-<a href="https://github.com/hardhik00007/legal-case-management-system-"><img src="assets/card-hardhik00007-legal-case-management-system-.svg" alt="legal-case-management-system-" width="49%"></a>
+<a href="https://github.com/hardhik00007/Bee-os"><img src="assets/card-hardhik00007-bee-os.svg" alt="Bee-os" width="49%"></a>
 <a href="https://github.com/hardhik00007/quantum-job-tracker"><img src="assets/card-hardhik00007-quantum-job-tracker.svg" alt="quantum-job-tracker" width="49%"></a>
-<a href="https://github.com/karthikvemula1307/idea-incubator-"><img src="assets/card-karthikvemula1307-idea-incubator-.svg" alt="idea-incubator-" width="49%"></a>
+<a href="https://github.com/hardhik00007/audienceiq"><img src="assets/card-hardhik00007-audienceiq.svg" alt="audienceiq" width="49%"></a>
 </p>
 
 <picture><source srcset="assets/languages.svg"><img src="assets/languages.svg" alt="Languages by repository" width="100%"></picture>

@@ -1,7 +1,7 @@
 ## Learning log
 
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=hardhik00007"><img src="https://www.gitskins.com/api/section/hero?username=hardhik00007&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F225023410%3Fu%3Df3785e8eb252533d29c6d4e1855eb499b5a4d941%26v%3D4" alt="hardhik00007 hero visual" /></a>
+  <a><img src="https://www.gitskins.com/api/section/hero?username=hardhik00007&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F225023410%3Fu%3Df3785e8eb252533d29c6d4e1855eb499b5a4d941%26v%3D4" alt="hardhik00007 hero visual" /></a>
 </p>
 
 **hardhik00007** · Backend or systems engineer

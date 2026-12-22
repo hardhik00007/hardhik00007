@@ -1,0 +1,97 @@
+{
+ "followers": 0,
+ "public_repos": 11,
+ "avatar_url": "https://avatars.githubusercontent.com/u/225023410?v=4",
+ "avatar": "",
+ "repos": [
+  {
+   "full_name": "hardhik00007/AQShield-",
+   "name": "AQShield-",
+   "language": "TypeScript",
+   "stars": 0,
+   "topics": [],
+   "description": ""
+  },
+  {
+   "full_name": "hardhik00007/legal-case-management-system-",
+   "name": "legal-case-management-system-",
+   "language": "JavaScript",
+   "stars": 0,
+   "topics": [],
+   "description": ""
+  },
+  {
+   "full_name": "hardhik00007/quantum-job-tracker",
+   "name": "quantum-job-tracker",
+   "language": "Python",
+   "stars": 0,
+   "topics": [],
+   "description": "Track IBM Quantum jobs in a Streamlit dashboard"
+  },
+  {
+   "full_name": "hardhik00007/audienceiq",
+   "name": "audienceiq",
+   "language": "Python",
+   "stars": 0,
+   "topics": [],
+   "description": ""
+  },
+  {
+   "full_name": "hardhik00007/Variable",
+   "name": "Variable",
+   "language": "Java",
+   "stars": 0,
+   "topics": [],
+   "description": ""
+  },
+  {
+   "full_name": "hardhik00007/Bee-os",
+   "name": "Bee-os",
+   "language": "C",
+   "stars": 0,
+   "topics": [],
+   "description": ""
+  },
+  {
+   "full_name": "hardhik00007/ccc-project",
+   "name": "ccc-project",
+   "language": "C++",
+   "stars": 0,
+   "topics": [],
+   "description": ""
+  },
+  {
+   "full_name": "hardhik00007/attendance",
+   "name": "attendance",
+   "language": "C++",
+   "stars": 0,
+   "topics": [],
+   "description": ""
+  },
+  {
+   "full_name": "hardhik00007/PackAugment_AI",
+   "name": "PackAugment_AI",
+   "language": "Jupyter Notebook",
+   "stars": 0,
+   "topics": [],
+   "description": ""
+  },
+  {
+   "full_name": "hardhik00007/sample-works",
+   "name": "sample-works",
+   "language": null,
+   "stars": 0,
+   "topics": [],
+   "description": ""
+  },
+  {
+   "full_name": "karthikvemula1307/idea-incubator-",
+   "name": "idea-incubator-",
+   "language": "JavaScript",
+   "stars": 0,
+   "topics": [],
+   "description": ""
+  }
+ ],
+ "days": []
+}

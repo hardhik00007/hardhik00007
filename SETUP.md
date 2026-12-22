@@ -1,52 +1,17 @@
-# Hardhik's GitHub profile
+# How to use this
 
-This folder contains the source for the special profile repository \`hardhik00007\`.
+Publish:
 
-## Files
+    git add -A
+    git commit -m "New animated profile"
+    git pull --rebase
+    git push
 
-\`\`\`text
-hardhik00007/
-├── README.md
-├── SETUP.md
-├── assets/
-│   ├── profile-banner.svg
-│   ├── project-aqshield.svg
-│   ├── project-variable.svg
-│   ├── project-quantum.svg
-│   ├── project-idea-incubator.svg
-│   ├── profile-stats.svg
-│   └── languages.svg
-├── scripts/
-│   └── update_profile_stats.py
-└── .github/workflows/
-    └── update-profile-stats.yml
-\`\`\`
+Then open the Actions tab, wait for "Update profile" to finish, and run `git pull`.
 
-## What changed
-
-- The header is an illustrated coding-desk scene. It borrows the reference's Japanese screen-print / packaging-art language without depicting a keyboard switch or sushi product.
-- Each featured project has its own locally stored illustration.
-- The broken \`github-readme-stats.vercel.app\` and \`github-readme-activity-graph.vercel.app\` embeds have been removed.
-- Local stats and language SVGs are stored in this repository. GitHub Actions refreshes them after relevant README/script changes, weekly, or manually from the Actions tab.
-- The streak card remains a separate hosted image. The full GitHub contribution calendar is available in the native Activity section on the profile page.
-
-## Update the profile
-
-Edit \`README.md\` to change the introduction, projects, technology list, or links. Replace \`assets/profile-banner.svg\` to change the banner, or update the four project SVGs to change the project artwork.
-
-To refresh the stats manually, open the profile repository's **Actions** tab, select **Refresh profile statistics**, and choose **Run workflow**. The workflow needs \`contents: write\` permission for its built-in GitHub token. The YAML in this package already declares that permission; repository Actions settings must allow the workflow token to write to the repository.
-
-The language card reports GitHub's primary-language label per public repository. It is not a measure of skill or exact byte share.
-
-## Local editing
-
-\`\`\`bash
-git clone https://github.com/hardhik00007/hardhik00007.git
-cd hardhik00007
-# edit README.md or assets/
-git add README.md assets scripts .github/workflows
-git commit -m "Update GitHub profile"
-git push
-\`\`\`
-
-The email link in the README is public. Remove it if you do not want the address visible to everyone.
+- Choose front-page projects: edit `featured` in config.json (`owner/repo`), commit, push.
+- Hide repos from the map: add their names to `hide_from_map`.
+- Change the intro line: edit `headline`.
+- Refresh now: Actions > Update profile > Run workflow.
+- Don't edit README.md by hand; the script rewrites it.
+- If the push of the bot fails: Settings > Actions > General > Workflow permissions > Read and write.
